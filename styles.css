@@ -6,7 +6,7 @@
 .main-nav a.active:after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:1px;background:#c4a66e}
 .page-hero{height:min(430px,45vw);min-height:320px;position:relative;color:#fff;overflow:hidden;background:#2d302b}
 .page-hero-image{position:absolute;inset:0;background-position:center;background-size:contain;background-repeat:no-repeat}
-.page-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,24,22,.82),rgba(23,24,22,.45) 60%,rgba(23,24,22,.2))}
+.page-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,24,22,.62) 0%,rgba(23,24,22,.32) 34%,rgba(23,24,22,.06) 62%,rgba(23,24,22,0) 100%)}
 .page-hero-copy{position:relative;z-index:1;padding:105px 9.5% 0;max-width:760px}
 .page-hero h1{font:500 clamp(40px,4.6vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2.5px;margin:0}
 .page-hero h1 em{font-family:Georgia,serif;font-weight:400}
@@ -63,7 +63,7 @@
 .main-nav a.active:after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:1px;background:#c4a66e}
 .page-hero{height:min(430px,45vw);min-height:320px;position:relative;color:#fff;overflow:hidden;background:#2d302b}
 .page-hero-image{position:absolute;inset:0;background-position:center;background-size:contain;background-repeat:no-repeat}
-.page-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,24,22,.82),rgba(23,24,22,.45) 60%,rgba(23,24,22,.2))}
+.page-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,24,22,.62) 0%,rgba(23,24,22,.32) 34%,rgba(23,24,22,.06) 62%,rgba(23,24,22,0) 100%)}
 .page-hero-copy{position:relative;z-index:1;padding:105px 9.5% 0;max-width:760px}
 .page-hero h1{font:500 clamp(40px,4.6vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2.5px;margin:0}
 .page-hero h1 em{font-family:Georgia,serif;font-weight:400}
@@ -148,5 +148,6 @@
 .page-hero.hero-wide .page-hero-copy,.page-hero.hero-medium .page-hero-copy{padding-top:clamp(45px,7vw,105px)}
 @media(max-width:650px){
   .page-hero.hero-wide,.page-hero.hero-medium{aspect-ratio:auto;height:360px;min-height:0}
-  .page-hero-image{background-size:cover}
+  .page-hero-image{background-size:contain}
 }
+.page-hero h1,.page-hero .eyebrow,.page-hero-intro{text-shadow:0 2px 14px rgba(0,0,0,.55)}
